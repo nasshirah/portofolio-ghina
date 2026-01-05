@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <meta name="description"
+        content="Personal Portfolio of a Creative Developer featuring projects, skills, and experience.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Portfolio.</a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link contact-btn">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting">Hello, I'm</span>
+                <h1 class="name">Khairunnisa Ghina Nashirah</h1>
+                <h2 class="role">UI/UX Designer</h2>
+                <p class="tagline">Designing intuitive user interfaces and experiences for mobile and web applications
+                    with a focus on user-centered design.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="blob-cont">
+                    <div class="yellow blob"></div>
+                    <div class="red blob"></div>
+                    <div class="green blob"></div>
+                </div>
+                <!-- Profile Image -->
+                <div class="profile-image-container">
+                    <img src="profile.jpg" alt="Khairunnisa Ghina - UI/UX Designer" class="profile-img" width="380"
+                        height="380" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a UI/UX Designer with a strong focus on designing intuitive user interfaces and seamless
+                        experiences for both mobile and web applications.</p>
+                    <p>My expertise lies in creating wireframes, interactive prototypes, and executing user-centered
+                        design development. I am accustomed to collaborating closely with development teams and
+                        stakeholders to ensure that every design implementation not only meets functional requirements
+                        but also aligns perfectly with user needs and business goals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Aug 2025 - Feb 2026</span>
+                        <h3 class="job-title">UI/UX Designer</h3>
+                        <p class="company">PT. Retali Mustajab Travel</p>
+                        <p class="description">Designed the UI/UX for an employee attendance web application (Web
+                            Absensi Karyawan). Developed navigation structures, layouts, and user flows for attendance
+                            and reporting features.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">Aug 2025 - Feb 2026</span>
+                        <h3 class="job-title">UI/UX Designer</h3>
+                        <p class="company">PT. Retali Mustajab Travel</p>
+                        <p class="description"><strong>UI/UX Mobile Application Travel Umrah</strong></p>
+                        <ul class="description-list">
+                            <li>Designed UI/UX for an Umrah travel mobile app.</li>
+                            <li>Created a simple, user-friendly interface for pilgrims.</li>
+                            <li>Collaborated with developers to ensure accurate design implementation.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2025</span>
+                        <h3 class="job-title">Flutter Developer (Student Project)</h3>
+                        <p class="company">School Project</p>
+                        <p class="description"><strong>Flutter UI Slicing Project</strong></p>
+                        <ul class="description-list">
+                            <li>Developed a Flutter UI slicing project.</li>
+                            <li>Built responsive layouts using core widgets.</li>
+                            <li>Learned widget hierarchy and UI principles.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2024</span>
+                        <h3 class="job-title">Web Developer (Laravel)</h3>
+                        <p class="company">School Project</p>
+                        <p class="description"><strong>SISFO Sarpras (Facilities Management System)</strong></p>
+                        <ul class="description-list">
+                            <li>Developed a web-based Facilities and Infrastructure Management System using Laravel.
+                            </li>
+                            <li>Worked on backend development, CRUD features, and database integration.</li>
+                            <li>Implemented MVC architecture for structured code organization.</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Item 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="date">2024</span>
+                        <h3 class="job-title">UI/UX Designer (Team Project)</h3>
+                        <p class="company">Team Project</p>
+                        <p class="description"><strong>BookEase</strong></p>
+                        <ul class="description-list">
+                            <li>Designed the UI/UX for BookEase as part of a team project.</li>
+                            <li>Focused on user flow, wireframing, and creating a clean and user-friendly interface.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="card education-card">
+                    <i class="fa-solid fa-graduation-cap card-icon"></i>
+                    <h3 class="degree">Student</h3>
+                    <p class="school">SMK Taruna Bhakti Depok</p>
+                    <p class="year">2023 - 2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Design & Tools</h3>
+                    <div class="badges">
+                        <span class="badge">Figma</span>
+                        <span class="badge">UI/UX Design</span>
+                        <span class="badge">Wireframing</span>
+                        <span class="badge">Prototyping</span>
+                        <span class="badge">User Research</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Development</h3>
+                    <div class="badges">
+                        <span class="badge">HTML</span>
+                        <span class="badge">CSS</span>
+                        <span class="badge">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="web-absensi-project.png" alt="Web Absensi Karyawan Design" class="img-placeholder"
+                            style="object-fit: cover;" width="400" height="200" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Web Absensi Karyawan</h3>
+                        <p>Employee attendance web application designed to improve operational efficiency. Features
+                            include attendance tracking, reporting, and data management.</p>
+                        <div class="project-tags">
+                            <span>UI/UX Design</span>
+                            <span>Web Design</span>
+                            <span>Figma</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-solid fa-eye"></i> View Design</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="umrah-project.png" alt="Mobile Travel Umrah App Design" class="img-placeholder"
+                            style="object-fit: cover;" width="400" height="200" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Mobile Travel Umrah App</h3>
+                        <p>A mobile application for Umrah travel services. Focused on creating a simple and informative
+                            interface for worship service users.</p>
+                        <div class="project-tags">
+                            <span>Mobile App</span>
+                            <span>UI Design</span>
+                            <span>User Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-solid fa-eye"></i> View Design</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="flutter-slicing-project.png" alt="Flutter UI Slicing" class="img-placeholder"
+                            style="object-fit: cover;" width="400" height="200" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Flutter UI Slicing</h3>
+                        <p>A Flutter UI slicing project converting UI designs into a responsive and user-friendly mobile
+                            application. Focused on proper widget structure and layout alignment.</p>
+                        <div class="project-tags">
+                            <span>Mobile App Development</span>
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/nasshirah/slicing-flutter" target="_blank"><i
+                                    class="fa-brands fa-github"></i> View Repository</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 4 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="sisfo-project.png" alt="SISFO Sarpras Web Application" class="img-placeholder"
+                            style="object-fit: cover;" width="400" height="200" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>SISFO Sarpras Web Application</h3>
+                        <p>A web-based Facilities and Infrastructure Management System built using Laravel. Manages
+                            inventory, borrowing, and returning data with a structured MVC approach.</p>
+                        <div class="project-tags">
+                            <span>Web Application Development</span>
+                            <span>Laravel</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/nasshirah/sisfo-sarpas-web.git" target="_blank"><i
+                                    class="fa-brands fa-github"></i> View Repository</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Project 5 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="bookease-project.png" alt="BookEase UI/UX Design" class="img-placeholder"
+                            style="object-fit: cover;" width="400" height="200" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>BookEase UI/UX Design</h3>
+                        <p>A team-based UI/UX design project for BookEase. Focused on creating intuitive user flows and
+                            a clean interface to enhance user experience.</p>
+                        <div class="project-tags">
+                            <span>UI/UX Design</span>
+                            <span>Figma</span>
+                            <span>User Research</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fa-solid fa-eye"></i> View Design</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section footer-section">
+        <div class="container contact-container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-text">Currently open for new opportunities in UI/UX Design.</p>
+
+            <div class="social-links">
+                <a href="mailto:nashirahghina@gmail.com" class="social-btn">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email Me</span>
+                </a>
+                <a href="https://wa.me/6285163661228" target="_blank" class="social-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>
+                        WhatsApp
+                    </span>
+                </a>
+
+            </div>
+
+            <footer class="footer">
+                <p>&copy; 2026 Khairunnisa Ghina Nashirah. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
